@@ -204,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0804-unique-morse-code-words](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0804-unique-morse-code-words) |
 | [0811-subdomain-visit-count](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0811-subdomain-visit-count) |
 | [0853-car-fleet](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0853-car-fleet) |
+| [0875-koko-eating-bananas](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0875-koko-eating-bananas) |
 | [0888-fair-candy-swap](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0888-fair-candy-swap) |
 | [0891-sum-of-subsequence-widths](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0891-sum-of-subsequence-widths) |
 | [0907-sum-of-subarray-minimums](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0907-sum-of-subarray-minimums) |
@@ -304,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0778-swim-in-rising-water](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0778-swim-in-rising-water) |
+| [0875-koko-eating-bananas](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0875-koko-eating-bananas) |
 | [0888-fair-candy-swap](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0888-fair-candy-swap) |
 | [0981-time-based-key-value-store](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0981-time-based-key-value-store) |
 | [1004-max-consecutive-ones-iii](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/1004-max-consecutive-ones-iii) |
