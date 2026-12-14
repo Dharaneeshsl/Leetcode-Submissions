@@ -212,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0724-find-pivot-index](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0739-daily-temperatures) |
 | [0740-delete-and-earn](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0740-delete-and-earn) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0746-min-cost-climbing-stairs](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0746-min-cost-climbing-stairs) |
@@ -602,6 +603,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0341-flatten-nested-list-iterator](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0341-flatten-nested-list-iterator) |
 | [0394-decode-string](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0394-decode-string) |
 | [0735-asteroid-collision](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0853-car-fleet) |
 | [0907-sum-of-subarray-minimums](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0907-sum-of-subarray-minimums) |
 | [1381-design-a-stack-with-increment-operation](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/1381-design-a-stack-with-increment-operation) |
@@ -613,6 +615,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0042-trapping-rain-water) |
+| [0739-daily-temperatures](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0853-car-fleet) |
 | [0907-sum-of-subarray-minimums](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0907-sum-of-subarray-minimums) |
 ## Simulation
