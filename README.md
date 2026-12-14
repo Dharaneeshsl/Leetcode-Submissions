@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1048-longest-string-chain](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/1048-longest-string-chain) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1079-letter-tile-possibilities](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/1079-letter-tile-possibilities) |
+| [1143-longest-common-subsequence](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/1143-longest-common-subsequence) |
 | [1268-search-suggestions-system](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/1268-search-suggestions-system) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1371-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/1371-find-the-longest-substring-containing-vowels-in-even-counts) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1014-best-sightseeing-pair](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/1014-best-sightseeing-pair) |
 | [1048-longest-string-chain](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/1048-longest-string-chain) |
 | [1137-n-th-tribonacci-number](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/1137-n-th-tribonacci-number) |
+| [1143-longest-common-subsequence](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/1143-longest-common-subsequence) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/1262-greatest-sum-divisible-by-three) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
@@ -1060,4 +1062,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0374-guess-number-higher-or-lower) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
