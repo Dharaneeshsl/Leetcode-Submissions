@@ -865,6 +865,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0241-different-ways-to-add-parentheses](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0241-different-ways-to-add-parentheses) |
 | [0282-expression-add-operators](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0282-expression-add-operators) |
 | [0313-super-ugly-number](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0313-super-ugly-number) |
+| [0319-bulb-switcher](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0368-largest-divisible-subset) |
 | [0382-linked-list-random-node](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0382-linked-list-random-node) |
 | [0486-predict-the-winner](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0486-predict-the-winner) |
@@ -1110,4 +1111,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/1143-longest-common-subsequence) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
