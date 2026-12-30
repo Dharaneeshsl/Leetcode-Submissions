@@ -151,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1668-maximum-repeating-substring](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/1668-maximum-repeating-substring) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2616-minimize-the-maximum-difference-of-pairs](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/2616-minimize-the-maximum-difference-of-pairs) |
+| [2681-power-of-heroes](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/2681-power-of-heroes) |
 | [3620-network-recovery-pathways](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/3620-network-recovery-pathways) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
@@ -300,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2616-minimize-the-maximum-difference-of-pairs](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/2616-minimize-the-maximum-difference-of-pairs) |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
+| [2681-power-of-heroes](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/2681-power-of-heroes) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [2869-minimum-operations-to-collect-elements](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/2869-minimum-operations-to-collect-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -406,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2578-split-with-minimum-sum](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/2578-split-with-minimum-sum) |
 | [2616-minimize-the-maximum-difference-of-pairs](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/2616-minimize-the-maximum-difference-of-pairs) |
+| [2681-power-of-heroes](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/2681-power-of-heroes) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3731-find-missing-elements](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -825,6 +828,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/2256-minimum-average-difference) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
+| [2681-power-of-heroes](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/2681-power-of-heroes) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/3739-count-subarrays-with-majority-element-ii) |
@@ -898,6 +902,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [2409-count-days-spent-together](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/2409-count-days-spent-together) |
 | [2578-split-with-minimum-sum](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/2578-split-with-minimum-sum) |
+| [2681-power-of-heroes](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/2681-power-of-heroes) |
 | [3101-count-alternating-subarrays](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/3101-count-alternating-subarrays) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
