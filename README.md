@@ -841,6 +841,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0399-evaluate-division](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0547-number-of-provinces) |
 | [0997-find-the-town-judge](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/0997-find-the-town-judge) |
+| [1791-find-center-of-star-graph](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/1791-find-center-of-star-graph) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3620-network-recovery-pathways](https://github.com/Dharaneeshsl/Leetcode-Submissions/tree/master/3620-network-recovery-pathways) |
